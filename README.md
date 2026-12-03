@@ -23,5 +23,5 @@ I build interactive maps, playable worlds, and tools for exploring real places.
 
 ## Tools & code
 
-- **3D Simulation Builder** is an agent skill for turning real campuses and neighborhoods into walkable 3D worlds in the browser. [Get the skill](https://github.com/jz0204/3D-simulation-builder)
+- **3D Simulation Builder (Agent Skill)** turns real campuses and neighborhoods into walkable 3D worlds in the browser. [Get the skill](https://github.com/jz0204/3D-simulation-builder-skill)
 - **Aggie Atlas** plans Aggie Spirit bus trips and walking connections around Bryan–College Station. [View code and setup](https://github.com/jz0204/aggie-bus-map)
